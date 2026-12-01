@@ -3,7 +3,8 @@ $paste_here = 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJl7jqc1dUeXAtjjYt99GmFGDxOS+
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHhd/pbPp+bjWidDiRVkaVd3wRb6/6ZiBIJexsvgsicn admin@192
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO5AzNlxdjEH/gKLuHncuHG16ALel06xm90ZGU8Uhdhf lenovo
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB8R+/1Ypa+hNmxhJ6GnRLNRltFQpG1fjVckaUMBUXft u0_a439@localhost
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPIy+t4sZkh5rf4DLhgpEbKHdKho1ldQNXwdrm9yue+8 u0_a330@localhost'
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPIy+t4sZkh5rf4DLhgpEbKHdKho1ldQNXwdrm9yue+8 u0_a330@localhost
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPoS7rF5eEO6PjJRCaiH3IopbQ+anoWam0gLe7XWbaiT esetp@server'
 
 $sshDir = Join-Path $env:USERPROFILE ".ssh"
 $authKeys = Join-Path $sshDir "authorized_keys"
